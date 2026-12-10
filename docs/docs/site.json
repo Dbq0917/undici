@@ -107,6 +107,10 @@
         },
         { "link": "/best-practices/proxy", "label": "Proxy" },
         {
+          "link": "/best-practices/homepage-fanout",
+          "label": "Homepage Fan-out"
+        },
+        {
           "link": "/best-practices/client-certificate",
           "label": "Client Certificate"
         },
