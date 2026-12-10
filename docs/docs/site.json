@@ -107,6 +107,10 @@
         },
         { "link": "/best-practices/proxy", "label": "Proxy" },
         {
+          "link": "/best-practices/idle-connection-timeout",
+          "label": "Idle Connection Timeouts"
+        },
+        {
           "link": "/best-practices/client-certificate",
           "label": "Client Certificate"
         },
